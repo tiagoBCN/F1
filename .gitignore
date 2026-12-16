@@ -1,0 +1,17 @@
+# Ignorar arquivos brutos de referência do Instagram
+referencia-instagram/
+(3) Instagram.html
+(3) Instagram_files/
+
+# Ignorar arquivos de sistema e editores
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
+.vscode/
+.idea/
+
+# Ignorar dependências e temporários
+node_modules/
+tmp/
+temp/
