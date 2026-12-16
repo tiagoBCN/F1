@@ -75,25 +75,60 @@
       </div>
     </div>
 
-    <!-- Mobile Menu Drawer -->
-    <div class="mobile-menu" id="mobile-menu" hidden>
+  </header>
+
+  <!-- Mobile Side Drawer -->
+  <div class="mobile-menu" id="mobile-menu" aria-hidden="true">
+    <div class="mobile-menu-backdrop" data-close-drawer></div>
+    <aside class="mobile-menu-panel" role="dialog" aria-modal="true" aria-label="Menu de navegação">
+      <div class="mobile-drawer-header">
+        <div class="brand">
+          <span class="brand-monogram" aria-hidden="true">
+            <svg viewBox="0 0 44 44" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="22" cy="22" r="21" stroke="currentColor" stroke-opacity="0.22" stroke-width="1"/>
+              <text x="11" y="27" font-family="'Cormorant Garamond', Georgia, serif" font-size="21" font-weight="500" fill="currentColor">L</text>
+              <text x="19" y="30" font-family="'Cormorant Garamond', Georgia, serif" font-size="20" font-weight="500" fill="currentColor">G</text>
+            </svg>
+          </span>
+          <span class="brand-text">
+            <span class="brand-name">Larissa Gabriele</span>
+            <span class="brand-sub">Beauty</span>
+          </span>
+        </div>
+        <button type="button" class="mobile-drawer-close" aria-label="Fechar menu" data-close-drawer>
+          &times;
+        </button>
+      </div>
+
       <nav class="mobile-nav" aria-label="Menu mobile">
-        <a href="#inicio" class="mobile-nav-link">Início</a>
-        <a href="#servicos" class="mobile-nav-link">Serviços</a>
-        <a href="#portfolio" class="mobile-nav-link">Portfólio</a>
-        <a href="#sobre" class="mobile-nav-link">Sobre</a>
-        <a href="#contato" class="mobile-nav-link">Contato</a>
+        <a href="#inicio" class="mobile-nav-link"><span>01</span>Início</a>
+        <a href="#servicos" class="mobile-nav-link"><span>02</span>Serviços</a>
+        <a href="#portfolio" class="mobile-nav-link"><span>03</span>Portfólio</a>
+        <a href="#sobre" class="mobile-nav-link"><span>04</span>Sobre</a>
+        <a href="#contato" class="mobile-nav-link"><span>05</span>Contato</a>
+      </nav>
+
+      <div class="mobile-drawer-footer">
+        <div class="mobile-drawer-meta">
+          <span>Campinas — SP · Brow &amp; Lash</span>
+          <a href="https://www.instagram.com/larissagabrielebeauty/" target="_blank" rel="noopener noreferrer">
+            @larissagabrielebeauty
+          </a>
+        </div>
         <a
           href="https://wa.me/5519995128823?text=Ol%C3%A1%20Larissa!%20Gostaria%20de%20agendar%20um%20hor%C3%A1rio."
           target="_blank"
           rel="noopener noreferrer"
           class="btn btn-primary mobile-nav-cta"
         >
-          Agendar horário pelo WhatsApp
+          <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true">
+            <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/>
+          </svg>
+          Agendar pelo WhatsApp
         </a>
-      </nav>
-    </div>
-  </header>
+      </div>
+    </aside>
+  </div>
 
   <main>
     <!-- HERO SECTION -->
@@ -510,6 +545,18 @@
               </figcaption>
             </button>
           </figure>
+        </div>
+
+        <!-- Mobile Slide Controls (visible <= 768px) -->
+        <div class="portfolio-slider-controls" aria-label="Controles do slide de resultados">
+          <button type="button" class="slider-arrow" id="slider-prev" aria-label="Resultado anterior">
+            &#8249;
+          </button>
+          <div class="slider-dots" id="slider-dots" role="tablist" aria-label="Selecionar resultado"></div>
+          <span class="slider-counter" id="slider-counter" aria-live="polite">1 / 12</span>
+          <button type="button" class="slider-arrow" id="slider-next" aria-label="Próximo resultado">
+            &#8250;
+          </button>
         </div>
       </div>
     </section>
