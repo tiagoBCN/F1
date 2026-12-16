@@ -957,54 +957,6 @@ button {
 }
 
 /* ==========================================================================
-   DEPOIMENTOS (Estrutura preparada para avaliações reais)
-   ========================================================================== */
-.testimonials-placeholder-grid {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 1.5rem;
-}
-
-.testimonial-slot {
-  background-color: rgba(255, 255, 255, 0.72);
-  border: 1px dashed var(--border-strong);
-  border-radius: var(--radius-md);
-  padding: 2rem 1.75rem;
-  display: flex;
-  flex-direction: column;
-  justify-content: space-between;
-  min-height: 220px;
-}
-
-.quote-mark {
-  font-family: var(--font-display);
-  font-size: 3rem;
-  line-height: 0.8;
-  color: var(--accent-rose);
-}
-
-.testimonial-placeholder-text {
-  margin-block: 0.85rem 1.5rem;
-  font-size: 0.92rem;
-  font-style: italic;
-  color: var(--ink-secondary);
-}
-
-.testimonial-author-placeholder {
-  display: flex;
-  align-items: center;
-  gap: 0.7rem;
-  font-size: 0.78rem;
-  color: var(--ink-muted);
-}
-
-.author-line {
-  width: 22px;
-  height: 1px;
-  background-color: var(--accent-gold);
-}
-
-/* ==========================================================================
    INSTAGRAM
    ========================================================================== */
 .ig-header {
@@ -1532,10 +1484,6 @@ a.contact-item:hover {
 
   .masonry-grid {
     column-count: 2;
-  }
-
-  .testimonials-placeholder-grid {
-    grid-template-columns: 1fr;
   }
 
   .footer-grid {
